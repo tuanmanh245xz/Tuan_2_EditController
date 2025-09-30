@@ -1,0 +1,16 @@
+﻿@model IEnumerable<Student>
+
+@{
+    ViewData["Title"] = "Student Details";
+}
+<h1>Student Details</h1>
+<div>
+    <h2>Student list</h2>
+    @foreach(var s in Model)
+    {
+        <div>
+            <p>@s.Id - @s.Name - @s.Age</p>
+        </div>
+    }
+
+</div>
